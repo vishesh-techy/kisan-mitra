@@ -15,7 +15,7 @@ This is my team's idea for Smart India Hackathon 2025, turned into a demo you ca
 About 86% of farm holdings in India are under two hectares ([Agriculture Census 2015-16](https://rsdebate.nic.in/bitstream/123456789/735788/1/PQ_258_16122022_U1127_p134_p135.pdf)). If you farm one of them, three things make life harder than it should be:
 
 - **A lot of it is guesswork.** Which crop, when to spray, when to water. Spray a few hours before rain and that money is gone.
-- **The information is all over the place.** Weather is on one site, mandi prices on another, schemes on a third, and much of it is in English.
+- **The information is all over the place.** Weather is on one site, mandi prices on another, schemes on a third, and most of it is in English only.
 - **Loans and insurance are confusing.** The schemes exist. Knowing which one fits you and where to apply is the hard part.
 
 ## The idea
@@ -49,7 +49,7 @@ Everything else follows from that. Big buttons, short sentences, your own langua
 - The advice rules, crop ranking, symptom checker, three languages and offline mode all work.
 - **Mandi prices are sample numbers.** The app says so on the screen. `scripts/fetch_prices.py` can swap in a price CSV from data.gov.in.
 - AI chat, photo diagnosis, email sign-in and a shared community are written and tested in `convex/`, but not deployed. Without them, community posts just stay in your browser.
-- Applying for a loan inside the app was part of the idea. It isn't built.
+- Applying for a loan inside the app was part of the idea, it isn't built yet.
 - The farming rules are general guidance. An agronomist should check them, and native speakers should check the Hindi and Punjabi, before a real farmer relies on this.
 
 ## Who pays for it
