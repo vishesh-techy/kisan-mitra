@@ -1,0 +1,16 @@
+{
+  "sample": true,
+  "updated": null,
+  "rows": [
+    { "commodity": "Wheat", "market": "Ludhiana", "state": "Punjab", "date": "", "min": 2300, "max": 2500, "modal": 2400 },
+    { "commodity": "Wheat", "market": "Indore", "state": "Madhya Pradesh", "date": "", "min": 2350, "max": 2750, "modal": 2550 },
+    { "commodity": "Paddy(Dhan)(Common)", "market": "Karnal", "state": "Haryana", "date": "", "min": 2200, "max": 2400, "modal": 2300 },
+    { "commodity": "Maize", "market": "Gulab Bagh", "state": "Bihar", "date": "", "min": 2000, "max": 2300, "modal": 2150 },
+    { "commodity": "Cotton", "market": "Rajkot", "state": "Gujarat", "date": "", "min": 6500, "max": 7500, "modal": 7000 },
+    { "commodity": "Soyabean", "market": "Ujjain", "state": "Madhya Pradesh", "date": "", "min": 4000, "max": 4600, "modal": 4300 },
+    { "commodity": "Mustard", "market": "Alwar", "state": "Rajasthan", "date": "", "min": 5500, "max": 6200, "modal": 5900 },
+    { "commodity": "Bengal Gram(Gram)(Whole)", "market": "Bikaner", "state": "Rajasthan", "date": "", "min": 5200, "max": 5800, "modal": 5500 },
+    { "commodity": "Potato", "market": "Agra", "state": "Uttar Pradesh", "date": "", "min": 900, "max": 1400, "modal": 1200 },
+    { "commodity": "Groundnut", "market": "Gondal", "state": "Gujarat", "date": "", "min": 5000, "max": 6400, "modal": 5800 }
+  ]
+}

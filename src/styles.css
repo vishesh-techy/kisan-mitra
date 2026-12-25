@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #12301f;
+  --color-soft: #4a6152;
+  --color-leaf: #17633a;
+  --color-sprout: #e9f2e4;
+  --color-mustard: #f6bd16;
+  --color-brick: #a32a1c;
+  --color-line: #c4d3c4;
+  --font-sans: "Mukta", "Mukta Mahee", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-ink;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+  h1 {
+    @apply text-3xl font-bold leading-tight text-balance;
+  }
+  h2 {
+    @apply text-xl font-bold leading-snug;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .button {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-leaf px-5 font-bold text-white disabled:opacity-50;
+  }
+  .button-plain {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-md border-2 border-leaf px-4 font-bold text-leaf disabled:opacity-50;
+  }
+  .button-text {
+    @apply min-h-11 font-bold text-leaf underline underline-offset-4;
+  }
+  .field {
+    @apply min-h-12 w-full rounded-md border-2 border-line bg-white px-3 text-ink placeholder:text-soft;
+  }
+  .choice {
+    @apply flex min-h-12 cursor-pointer items-center rounded-md border-2 border-line px-3 has-checked:border-leaf has-checked:bg-sprout has-checked:font-bold has-focus-visible:outline-3 has-focus-visible:outline-ink;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Kisan Mitra",
+  "short_name": "Kisan Mitra",
+  "description": "Crop, weather and market advice for small farmers",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#17633a",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
